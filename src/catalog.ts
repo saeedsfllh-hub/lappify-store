@@ -357,4 +357,5 @@ export const defaultStoreSettings = {
     { id: 'safepay', name: 'Safepay', enabled: false, details: 'Enable after connecting your Safepay merchant account.' },
     { id: 'payfast', name: 'PayFast', enabled: false, details: 'Enable after connecting your PayFast merchant account.' },
    
-    
+   ],
+  };
