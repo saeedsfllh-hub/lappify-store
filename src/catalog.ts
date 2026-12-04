@@ -271,8 +271,20 @@ const priced: Record<string, { variants: Variant[]; images: string[] }> = {
       'https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/14-5430/pdp/laptop-latitude-14-5430-pdp-module-5.psd?align=0%2C0&fit=constrain%2C1&fmt=png-alpha&hei=781&op_usm=1.75%2C0.3%2C2%2C0&pscan=auto&qlt=90%2C0&resMode=sharp&wid=950',
     ],
   },
-};
 
+  'lenovo-thinkpad-t14-gen-4': {
+    variants: [
+      { ram: 8, storage: 256, price: 145000 },
+      { ram: 16, storage: 256, price: 155000 },
+      { ram: 16, storage: 512, price: 165000 },
+    ],
+    images: [
+      '/images (3).jpg',
+      '/images (4).jpg',
+      '/images (5).jpg',
+    ],
+  },
+};
 export const baseCatalog: Product[] = rows.map(build).map(p => {
   const o = priced[p.id];
   return o ? { ...p, variants: o.variants, images: o.images, image: o.images[0] } : p;
